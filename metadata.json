@@ -1,0 +1,6 @@
+{
+  "name": "Aprende Español - Իսպաներենի Ուսուցում",
+  "description": "Իսպաներենի որոշյալ հոդերի 18-մասանոց տեսություն հայերենով և 6 ինտերակտիվ ուսուցողական խաղեր A1 մակարդակի համար:",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
